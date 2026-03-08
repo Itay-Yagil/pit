@@ -1,0 +1,1 @@
+DEFAULT_MAIN_BRANCH_NAME = "master"
