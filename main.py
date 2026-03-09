@@ -1,8 +1,8 @@
-import pit.commands
+from pit.commands import COMMAND_DICT
+import sys
 
-def main():
-    pit.commands.init_cmd()
-    pit.commands.commit_cmd()
 
-if __name__ == "__main__":
-    main()
+command_line = " ".join(sys.argv)
+if len(sys.argv) < 2:
+    raise Exception
+COMMAND_DICT[sys.argv[1]].run(command_line)
